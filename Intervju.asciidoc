@@ -22,4 +22,6 @@
 
 9. Da li je potrebna neka statistika ili izvještaji vezani za zaposlene, ukoliko jeste, sta je sve ta statistika ili izvještaji trebaju sadrzavati?
 
-10. Za kraj da li postoji nešto što biste željeli naglasiti dodatno?
+10 Da li treba omoguciti pretragu zaposlenih po imenu, broju odradjenih sati ili nečemu drugom ?
+
+11. Za kraj da li postoji nešto što biste željeli naglasiti dodatno?
