@@ -2,7 +2,7 @@
 ..  Da li aplikacija treba da se zove "Aplikacija za evidenciju radnog vremena"?
 
 . Ko je sve u mogucnosti mijenjati sadržaj podataka u aplikaciji?
-. . Da li smije gost (osoba koja nije zaposelna u preduzecu) pristupiti podacima u aplikaciji?
+.. Da li smije gost (osoba koja nije zaposelna u preduzecu) pristupiti podacima u aplikaciji?
 
 . Da li treba razdvojiti nivoe pristupa za razlicite korisnike i kako?
 ..  Da li radnici preduzeca, u kojoj ce biti implementirana aplikacija, trebaju da imaju uvid u tudje radno vrijeme?
