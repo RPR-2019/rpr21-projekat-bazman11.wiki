@@ -1,27 +1,27 @@
-1. Ko su korisnici aplikacije za upravljanje nastavnim materijalima?
-. Da li aplikacija treba da se zove "Aplikacija za evidenciju radnog vremena"?
+. Ko su korisnici aplikacije za upravljanje nastavnim materijalima?
+..  Da li aplikacija treba da se zove "Aplikacija za evidenciju radnog vremena"?
 
-2. Ko je sve u mogucnosti mijenjati sadržaj podataka u aplikaciji?
-. Da li smije gost (osoba koja nije zaposelna u preduzecu) pristupiti podacima u aplikaciji?
+. Ko je sve u mogucnosti mijenjati sadržaj podataka u aplikaciji?
+. . Da li smije gost (osoba koja nije zaposelna u preduzecu) pristupiti podacima u aplikaciji?
 
-3. Da li treba razdvojiti nivoe pristupa za razlicite korisnike i kako?
-. Da li radnici preduzeca, u kojoj ce biti implementirana aplikacija, trebaju da imaju uvid u tudje radno vrijeme?
+. Da li treba razdvojiti nivoe pristupa za razlicite korisnike i kako?
+..  Da li radnici preduzeca, u kojoj ce biti implementirana aplikacija, trebaju da imaju uvid u tudje radno vrijeme?
 
-4. Koje su moguce izmjene sistema?
-. Da li aplikacija treba da ima "postavke" koje bi zaposlenici koristili za izmjene u svom korisnickom racunu?
+. Koje su moguce izmjene sistema?
+..  Da li aplikacija treba da ima "postavke" koje bi zaposlenici koristili za izmjene u svom korisnickom racunu?
 
-5. Da li su potrebne neke vrste notifikacija, recimo ako zaposleni ispuni normu za godisnji, ukoliko uopce norma postoji?
-. Da li korisnik(zaposleni) treba da ima mogucnost "rezervisanja termina" za godisnji odmor?
-. Da li zaposlenik treba da ima mogucnost odabira "zamjenika" dok je na godisnjem?
-. Da li administrator moze promijeniti termin godisnjeg odmora za zaposlenog i promjenu njegove zamjene?
-. Da li aplikacija treba da ispisuje neki vid upozorenja ako se zaposleni zakasni na posao, ili se ranije odjavi sa posla?
+. Da li su potrebne neke vrste notifikacija, recimo ako zaposleni ispuni normu za godisnji, ukoliko uopce norma postoji?
+.. Da li korisnik(zaposleni) treba da ima mogucnost "rezervisanja termina" za godisnji odmor?
+..  Da li zaposlenik treba da ima mogucnost odabira "zamjenika" dok je na godisnjem?
+..  Da li administrator moze promijeniti termin godisnjeg odmora za zaposlenog i promjenu njegove zamjene?
+..  Da li aplikacija treba da ispisuje neki vid upozorenja ako se zaposleni zakasni na posao, ili se ranije odjavi sa posla?
 
-6. Da li buduca aplikacija treba da bude dvojezicna?
+. Da li buduca aplikacija treba da bude dvojezicna?
 
-7. Da li zaposleni u toku radnog vijeka moze preci na "visu funkciju"?
+. Da li zaposleni u toku radnog vijeka moze preci na "visu funkciju"?
 
-9. Da li je potrebna neka statistika ili izvještaji vezani za zaposlene, ukoliko jeste, sta je sve ta statistika ili izvještaji trebaju sadrzavati?
+. Da li je potrebna neka statistika ili izvještaji vezani za zaposlene, ukoliko jeste, sta je sve ta statistika ili izvještaji trebaju sadrzavati?
 
-10 Da li treba omoguciti pretragu zaposlenih po imenu, broju odradjenih sati ili nečemu drugom ?
+. Da li treba omoguciti pretragu zaposlenih po imenu, broju odradjenih sati ili nečemu drugom ?
 
-11. Za kraj da li postoji nešto što biste željeli naglasiti dodatno?
+. Za kraj da li postoji nešto što biste željeli naglasiti dodatno?
