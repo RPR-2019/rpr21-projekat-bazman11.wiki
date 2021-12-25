@@ -40,3 +40,8 @@
 5.b Da
 5.c Da
 5.d Ne
+6. Treba biti na 2 jezika (engleski i bhs).
+7. Ne
+8. Ne
+9. Treba omogućiti pretragu po imenu.
+10. Aplikacija mora imati Log in prozor sa username i password poljima.
