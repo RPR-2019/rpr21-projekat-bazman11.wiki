@@ -25,3 +25,18 @@
 . Da li treba omoguciti pretragu zaposlenih po imenu, broju odradjenih sati ili nečemu drugom ?
 
 . Za kraj da li postoji nešto što biste željeli naglasiti dodatno?
+
+### Odgovori:
+1. Korisnici aplikacije su zaposleni u nekoj firmi.
+1.a Da
+2. Pošto će aplikacija biti namjenjena samo korisnicima koji su zaposleni, svaki zaposlenik ima pravo mijenjati sadržaj za svoje radno vrijeme.
+2.a Ne
+3. Samo zaposenici koji imaju svoj username i password mogu pristupiti aplikaciji, svaki zaposlenik može vidjeti listu zaposlenika sa radnim vremenima, ali može mijenjati samo svoje radno vrijeme.
+3.a Da, ali samo ga mogu vidjeti, ne mijenjati.
+4. Moguće su samo izmjene nad podacima zaposlenika.
+4.a Svaki zaspoenik može mijenjati svoje podatke u profilu, ime, prezime, username, e-mail i password.
+5. Ne
+5.a Da
+5.b Da
+5.c Da
+5.d Ne
